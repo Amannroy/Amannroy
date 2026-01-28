@@ -7,7 +7,7 @@
 
 - 🔭 I am currently pursuing my MCA and am passionate about solving Data Structures and Algorithms problems.  
 - 🌱 I am keenly interested in the software developer role and enjoy building full-stack applications.  
-- 💻 My tech stack includes **Java, JavaScript, HTML, CSS, ReactJS, NodeJS, Express, MongoDB, MySQL, Python, Gen-AI**.  
+- 💻 My tech stack includes **Java, JavaScript, ReactJS, NodeJS, Express, MongoDB, MySQL, Python, Gen-AI**.  
 - ⚙️ I am also curious about how cable systems are made and love to understand how technologies work behind the scenes.  
 - 💬 Ask me about **JavaScript, ReactJS, NodeJS, MySQL, MongoDB**  
 - 📫 How to reach me: **royaman56456@gmail.com**  
