@@ -1,84 +1,47 @@
-<h1 align="center">Hi 👋, I'm Aman Roy</h1>
-<h3 align="center">A passionate full-stack developer from India, currently pursuing MCA</h3>
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/69011963/137184767-79a13ec7-1bb3-4341-a6da-3a149c9c159a.gif">
+# Hi, I'm Aman Roy 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=amannroy&label=Profile%20views&color=0e75b6&style=flat" alt="amannroy" /> </p>
+### Software Engineer | Full Stack Developer | AI Integration
 
-- 🔭 I am currently pursuing my MCA and am passionate about solving Data Structures and Algorithms problems.  
-- 🌱 I am keenly interested in the software developer role and enjoy building full-stack applications.  
-- 💻 My tech stack includes **Java, JavaScript, ReactJS, NodeJS, Express, MongoDB, MySQL, Python, Gen-AI**.  
-- ⚙️ I am also curious about how cable systems are made and love to understand how technologies work behind the scenes.  
-- 💬 Ask me about **JavaScript, ReactJS, NodeJS, MySQL, MongoDB**  
-- 📫 How to reach me: **royaman56456@gmail.com**  
+I'm a Software Engineer passionate about building scalable web applications, backend systems, and practical AI-powered products.
 
-🚀 **My Portfolio** → [Visit here 🌐](https://portfolio-live-website.netlify.app/)  
+- 💻 Working with Node.js, Express.js, TypeScript, React.js and PostgreSQL.
+- 🔧 Experience developing REST APIs, payment integrations, authentication and production features.
+- 🤖 Integrated Azure OCR, Azure OpenAI and an existing RAG pipeline into an AI-powered PDF-to-MCQ workflow.
+- 🚀 Building AI-enabled applications using Google Gemini.
+- 🧠 Solved 364 problems on LeetCode.
+- 🎓 MCA graduate from Lovely Professional University.
 
----
+### Tech Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aman roy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aman roy" height="30" width="40" /></a>
-<a href="https://discord.gg/t" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="t" height="30" width="40" /></a>
-</p>
+**Languages:** JavaScript, TypeScript, SQL, Python (Basic)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://babeljs.io/" target="_blank" rel="noreferrer"> 
-  <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> 
-</a> 
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> 
-</a> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-</a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-</a> 
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> 
-</a> 
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> 
-</a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-</a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-</a> 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-</a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-</a> 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-</a> 
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> 
-</a> 
-<a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> 
-</a> 
-<a href="https://postman.com" target="_blank" rel="noreferrer"> 
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
-</a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-</a> 
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-</a> 
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> 
-</a> 
-</p>
+**Frontend:** React.js, Redux, Zustand, HTML, CSS, Tailwind CSS
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=amannroy&show_icons=true&locale=en&layout=compact" alt="amannroy" /></p>
+**Backend:** Node.js, Express.js, REST APIs, JWT
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=amannroy&show_icons=true&locale=en" alt="amannroy" /></p>
+**Databases:** PostgreSQL, MongoDB, MySQL
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amannroy&" alt="amannroy" /></p>
+**AI:** Google Gemini, Azure OpenAI, Azure OCR, RAG Integration
+
+**Tools:** Git, GitHub, Docker, GitHub Actions, Postman
+
+### Featured Projects
+
+**1. AI Invoice Generator**
+- Generate invoice data from natural language using Gemini.
+- Backend handles calculations and invoice management.
+- [Live Demo](https://ai-invoice-one.vercel.app/) | [Source Code](https://github.com/Amannroy/AI-Invoice)
+
+**2. AI Auto Blog Platform**
+- Generate blog drafts using Gemini.
+- Includes admin review, publishing and comment moderation.
+- [Live Demo](https://auto-blog-app.vercel.app/) | [Source Code](https://github.com/Amannroy/Auto-Blog-App)
+
+### Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/aman-roy-1b57801ba/)
+- [Portfolio](https://aman-portfolio-c6oa.vercel.app/)
+- [GitHub](https://github.com/Amannroy)
+- [LeetCode](https://leetcode.com/u/AmanRRoy/)
+- Email: royaman56456@gmail.com
